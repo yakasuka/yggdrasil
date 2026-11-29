@@ -1,12 +1,13 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 6dee91e937c93932201cbd61a381214ffe26b0aa
-# total: 1351 (upstream 1338, extra 13)
+# upstream blob: f12b0ec14adf3095054bfdb4a37753c32b134a4f
+# total: 1358 (upstream 1345, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
   - '+.028zk01.net'
   - '+.03241119.xyz'
+  - '+.03917003.com'
   - '+.04805545.com'
   - '+.0734cn.top'
   - '+.0759mall.com'
@@ -333,6 +334,7 @@ payload:
   - '+.diyiedu.com'
   - '+.dldcsj.com'
   - '+.dnshe.com'
+  - '+.doc110.com'
   - '+.docker.1panel.live'
   - '+.docker.kejilion.pro'
   - '+.docker.unsee.tech'
@@ -423,6 +425,7 @@ payload:
   - '+.fzshouji.com'
   - '+.fzvcolco.com'
   - '+.fzwqq.com'
+  - '+.g74.com'
   - '+.g7c3wqc.cc'
   - '+.gacicv.com'
   - '+.gaishitongshu.com'
@@ -581,6 +584,7 @@ payload:
   - '+.hwjianmo.com'
   - '+.hwwlyz.com'
   - '+.hwzuku.com'
+  - '+.hxzhyl.com'
   - '+.hybiome.com'
   - '+.hzhuanen.top'
   - '+.hzlawyer.net'
@@ -795,6 +799,7 @@ payload:
   - '+.moctory.com'
   - '+.modaiyun.com'
   - '+.modelscope.net'
+  - '+.mojuedu.com'
   - '+.monkeyray.net'
   - '+.montain.top'
   - '+.morefuntengyun.com'
@@ -1246,6 +1251,7 @@ payload:
   - '+.xzsckj.com'
   - '+.xzzhtc.com'
   - '+.yayi360.com'
+  - '+.yc027.com'
   - '+.ychpt.com'
   - '+.ycjintou.com'
   - '+.ycoo.net'
@@ -1287,6 +1293,7 @@ payload:
   - '+.yueyouqu.com'
   - '+.yunqin.online'
   - '+.yunzuoye.net'
+  - '+.yx007.com'
   - '+.yydsys.de'
   - '+.yyshub.top'
   - '+.yyxdmn.com'
