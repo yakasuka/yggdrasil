@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="docs/zh-CN.md">简体中文</a>　·　<a href="docs/en.md">English</a><br />
-  <a href="https://yggdrasil-afx.pages.dev/">项目主页</a>　·　<a href="https://yggdrasil-afx.pages.dev/config-builder">配置工坊</a>　·　<a href="config-builder/docs/DEPLOYMENT.md">部署指南</a>
+  <a href="https://yggdrasil-app.pages.dev/">项目主页</a>　·　<a href="https://yggdrasil-app.pages.dev/config-builder">配置工坊</a>　·　<a href="https://github.com/yakasuka/config-builder">工坊源码</a>
 </p>
 
 <!-- SEO: keywords, positioning and key facts. Keep in sync with resources/scripts/repo-metadata.mjs and index.html. -->
@@ -81,7 +81,7 @@ Yggdrasil 是一套面向 **Mihomo / Clash / OpenClash / Clash Verge** 的配置
 
 - [中文指南：架构、规则、配置选择与使用说明](docs/zh-CN.md)　·　[English guide](docs/en.md)
 - [Ratatoskr 主配置](resources/template/ratatoskr-template.yaml) · [Release 下载](https://github.com/yakasuka/yggdrasil/releases/latest/download/ratatoskr-template.yaml)
-- [部署指南](config-builder/docs/DEPLOYMENT.md) · [实现路径](config-builder/docs/IMPLEMENTATION.md) · [图标来源](assets/icons/macosicons/README.md) · [配置工坊 README](config-builder/README.md)
+- [配置工坊源码](https://github.com/yakasuka/config-builder) · [图标来源](assets/icons/macosicons/README.md)
 
 ### 目录结构
 
@@ -102,28 +102,15 @@ sitemap.xml / robots.txt                    SEO
 .github/workflows/publish-release.yml       模板 Release
 ```
 
-子项目：**config-builder**，前端、自建后端与边缘代理单独更新，后续可整体拆仓。
+配置工坊已拆分为独立仓库：[yakasuka/config-builder](https://github.com/yakasuka/config-builder)。前端、自建后端与 CF 边缘代理都在那里维护，本仓库只保留 Ratatoskr 模板、规则、落地页与文档。
 
-```text
-config-builder/     静态前端 + Node 后端 + 测试 + 部署模板
-  docs/             专属文档：部署指南 / 实现路径
-functions/          CF Pages 透明代理（Pages 约定要求留在仓库根）
-service.json        静态站指向后端的地址（根级，构建器写入）
-_redirects / _routes.json                   CF 路由（根级，构建器配套）
-.github/workflows/check.yml                 构建与测试（仅构建器路径触发）
-.github/workflows/sync-static.yml           静态产物同步到 GitHub Pages
-.github/workflows/deploy-cloudflare.yml     手动发布 CF Pages
-.github/workflows/call-service.yml          后端只读冒烟测试
-.github/workflows/sync-frontinfo.yml        桥接：管理后台草稿 → 主线 YAML
-```
-
-`index.html`、`assets/`、`config-builder/`、`sponsor/`、`functions/` 与根级路由文件由 GitHub Pages / Cloudflare Pages 直接读取，路径不可更改。`sync-frontinfo.yml` 是唯一跨边界链路：草稿来自构建器后端，但写入的是主线模板。
+`index.html`、`assets/`、`sponsor/` 与 `resources/` 由 GitHub Pages 直接读取，路径不可更改。模板与规则是本仓库主线，由工作流同步并发布 Release。
 
 ### 赞助支持
 
 如果 Yggdrasil 帮到了你，可以用一杯咖啡支持后续维护。点击下方链接，选择 **微信 / 支付宝 / PayPal** 任意方式打赏：
 
-<pre><code><a href="https://yggdrasil-afx.pages.dev/sponsor/">https://yggdrasil-afx.pages.dev/sponsor/</a>  →  打开打赏页面</code></pre>
+<pre><code><a href="https://yggdrasil-app.pages.dev/sponsor/">https://yggdrasil-app.pages.dev/sponsor/</a>  →  打开打赏页面</code></pre>
 
 ### 贡献者
 

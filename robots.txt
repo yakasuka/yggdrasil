@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yggdrasil-afx.pages.dev/sitemap.xml
+Sitemap: https://yggdrasil-app.pages.dev/sitemap.xml

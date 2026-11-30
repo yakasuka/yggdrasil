@@ -8,7 +8,7 @@
 
 Yggdrasil is the application and tooling around **Ratatoskr**, its core Mihomo configuration and shared builder template.
 
-[中文指南](zh-CN.md)　·　[Open Config Builder](https://yggdrasil-afx.pages.dev/config-builder)　·　[Back to project cover](../README.md)
+[中文指南](zh-CN.md)　·　[Open Config Builder](https://yggdrasil-app.pages.dev/config-builder)　·　[Back to project cover](../README.md)
 
 </div>
 
@@ -37,7 +37,7 @@ The builder reads the same Ratatoskr template used as the configuration source. 
 Subscription / node file → Config Builder → Ratatoskr template → Personal Mihomo YAML
 ```
 
-Maintenance boundary: `resources/` (template and rules) is the repository main line, driven by rule sync and releases. `config-builder/` is an independently updated subproject with its own front end, self-hosted service, CF proxies and docs. Pages conventions keep `functions/`, `service.json`, `_redirects` and `_routes.json` at the repository root, but they are maintained by that subproject.
+Maintenance boundary: `resources/` (template and rules) is the repository main line, driven by rule sync and releases. The Config Builder is now a [separate repository](https://github.com/yakasuka/config-builder) with its own front end, self-hosted service, CF proxies and docs.
 
 ## Configuration options
 
@@ -53,11 +53,11 @@ The main repository cover includes a visual preview of app, region, and strategy
 
 ## Getting started
 
-Open the **[Config Builder](https://yggdrasil-afx.pages.dev/config-builder)**, import a subscription or node file, select regions and strategies, choose application routes, then review and download the generated YAML.
+Open the **[Config Builder](https://yggdrasil-app.pages.dev/config-builder)**, import a subscription or node file, select regions and strategies, choose application routes, then review and download the generated YAML.
 
 The builder accepts subscription YAML, Base64 content, and common node links. Subscription traffic information comes from the provider. Optional delay checks measure TCP connection setup time; they are not ICMP ping or full proxy latency measurements.
 
-Without a deployed service, local node-file import, preview, and download remain available. Subscription fetching through a cross-origin proxy and persistent subscription links require the corresponding service to be deployed. See the [deployment guide](../config-builder/docs/DEPLOYMENT.md).
+Without a deployed service, local node-file import, preview, and download remain available. Subscription fetching through a cross-origin proxy and persistent subscription links require the corresponding service to be deployed. See the [Config Builder repository](https://github.com/yakasuka/config-builder).
 
 ## Configuration files
 
@@ -67,19 +67,11 @@ Network takeover features such as DNS, TUN, and sniffing are configured per clie
 
 ## Development and deployment
 
-The static front end lives in `config-builder/` and is published identically on Cloudflare Pages and GitHub Pages. The self-hosted Node service in `config-builder/server/` is a public API: users submit their own subscription URLs, choose regions, strategies, apps and rule modules in the wizard, and receive a friendly link like `/config-builder?token=guagua` based on the configuration name they typed. An optional 1–64 character password can be appended as `&pwd=...` so two people can keep the same memorable name; it is hashed into the storage key but appears in the link in plain text, so treat the whole link as the credential. The name and password map to an internal random ID/key pair, the YAML is served inline (no download) and can be opened directly in a browser. The config is rendered by editing `ratatoskr-template.yaml` in place, preserving its comments, flow style, anchors and client-side `GEOSITE`/`GEOIP` rules; nodes are referenced as remote `proxy-providers` using the airport URL and are never inlined. Legacy `/subscription/<id>/<key>.yaml` links have been removed. No shared token and no private repository are involved. No Cloudflare Worker, Function business logic or KV namespace is used.
+The Config Builder is developed in its [own repository](https://github.com/yakasuka/config-builder) and published on Cloudflare Pages. Its self-hosted Node service is a public API: users submit their own subscription URLs, choose regions, strategies, apps and rule modules in the wizard, and receive a friendly link like `/config-builder?token=guagua` based on the configuration name they typed. An optional 1–64 character password can be appended as `&pwd=...` so two people can keep the same memorable name; it is hashed into the storage key but appears in the link in plain text, so treat the whole link as the credential. The name and password map to an internal random ID/key pair, the YAML is served inline (no download) and can be opened directly in a browser. The config is rendered by editing `ratatoskr-template.yaml` in place, preserving its comments, flow style, anchors and client-side `GEOSITE`/`GEOIP` rules; nodes are referenced as remote `proxy-providers` using the airport URL and are never inlined. Legacy `/subscription/<id>/<key>.yaml` links have been removed. No shared token and no private repository are involved. No Cloudflare Worker business logic or KV namespace is used.
 
-The review step can also issue a 36-character hex share code (`/api/presets`). Pasting that code on the first step restores the same regions, strategies, apps and rule modules. Airport URLs are excluded by default and only stored when the sharer explicitly opts in; a code containing them is a credential and should be shared privately. See the [implementation map](../config-builder/docs/IMPLEMENTATION.md) and the [deployment guide](../config-builder/docs/DEPLOYMENT.md).
+The review step can also issue a 36-character hex share code (`/api/presets`). Pasting that code on the first step restores the same regions, strategies, apps and rule modules. Airport URLs are excluded by default and only stored when the sharer explicitly opts in; a code containing them is a credential and should be shared privately. See the [Config Builder repository](https://github.com/yakasuka/config-builder).
 
-```sh
-npm --prefix config-builder ci
-cp config-builder/server/.env.example config-builder/server/.env
-SERVICE_BASE_URL=https://api.example.com npm --prefix config-builder run build
-npm --prefix config-builder test
-npm --prefix config-builder run server
-```
-
-The backend listens on `http://127.0.0.1:8788`. Both Cloudflare Pages and GitHub Pages publish the repository root; the [functions](../functions/) folder contains Cloudflare's transparent proxies for subscription links, traffic and the admin dashboard, and `service.json` points both static hosts at the backend. To add an application or region, edit `resources/template/ratatoskr-template.yaml` and run `npm --prefix config-builder run catalog` (also triggered by `build`) to regenerate [catalog.json](../config-builder/shared/catalog.json).
+To add an application or region, edit `resources/template/ratatoskr-template.yaml` here and regenerate the catalog from the Config Builder repository (also triggered by its `build`). The backend listens on `http://127.0.0.1:8788`. The builder's Cloudflare Pages deployment contains transparent proxies for subscription links, traffic and the admin dashboard; see its repository for setup commands.
 
 ## Contributors
 
