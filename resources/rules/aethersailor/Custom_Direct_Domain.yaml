@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 0e8dbb2bdbbeff248d13e76fe075a7acd19b7825
-# total: 1359 (upstream 1346, extra 13)
+# upstream blob: a5e3125b05d564dcd40777b06f2783e3689036f8
+# total: 1364 (upstream 1351, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -25,6 +25,7 @@ payload:
   - '+.1335273.com'
   - '+.14590562.com'
   - '+.153532.com'
+  - '+.16688.store'
   - '+.17van.com'
   - '+.1996999.xyz'
   - '+.1o057bolbb.com'
@@ -249,6 +250,8 @@ payload:
   - '+.cgicop.com'
   - '+.changjirb.com'
   - '+.changzhi.top'
+  - '+.chaodingjizhi.com'
+  - '+.chaodingroi.com'
   - '+.chaoway.net'
   - '+.chatlabs.net'
   - '+.chaxunjiao.com'
@@ -644,6 +647,7 @@ payload:
   - '+.jh96095.com'
   - '+.jiangningwater.com'
   - '+.jiangyuxj.com'
+  - '+.jianqingtech.com'
   - '+.jianzhixiaoke.net'
   - '+.jiaohukejian.com'
   - '+.jiaoyanyun.com'
@@ -1292,6 +1296,7 @@ payload:
   - '+.yuanqidesk3.com'
   - '+.yueti.vip'
   - '+.yueyouqu.com'
+  - '+.yunchen888.com'
   - '+.yunqin.online'
   - '+.yunzuoye.net'
   - '+.yx007.com'
