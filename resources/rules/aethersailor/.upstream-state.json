@@ -1,18 +1,18 @@
 {
   "Custom_Direct_Domain.yaml": {
-    "upstream": "3b6a800c099317090d1689472a50003b8b646839",
+    "upstream": "ab8c39aa82284e8334951f25697472863176a869",
     "overlay": "bb5d42d22604a9df",
-    "syncedAt": "2026-12-01T23:37:55.949Z"
+    "syncedAt": "2026-12-02T18:33:15.324Z"
   },
   "Custom_Direct_Classical_IP.yaml": {
-    "upstream": "7dc3df345f4e8f68d28ecbf4eec408ac4e69a136",
+    "upstream": "5613e0bb11224dbbaa35f97db7779c2c4c6f42b7",
     "overlay": "e3f020e0185a2be1",
-    "syncedAt": "2026-11-21T19:45:49.884Z"
+    "syncedAt": "2026-12-02T18:33:14.944Z"
   },
   "Custom_Proxy_Domain.yaml": {
-    "upstream": "53df2124316f8728ece110f47d32f6e1d6a6fc75",
+    "upstream": "20c3c0d17085550b886fbe0af14be2aee3a9a96f",
     "overlay": "c75f1ca8d0bc8188",
-    "syncedAt": "2026-11-06T08:35:52.160Z"
+    "syncedAt": "2026-12-02T18:33:16.648Z"
   },
   "Custom_Proxy_Classical_IP.yaml": {
     "upstream": "6e41e19ba410338a53b35d2c176a24bf588d0740",
@@ -25,9 +25,9 @@
     "syncedAt": "2026-11-06T08:35:56.677Z"
   },
   "Custom_Direct_Classical.yaml": {
-    "upstream": "4f8d7b448ced8df29c6357a3c775bfb9d40a4908",
+    "upstream": "c60260a580236d1783b3486c0d125ac3aee924fa",
     "overlay": "dfb0017df226aa41",
-    "syncedAt": "2026-12-01T23:37:55.354Z"
+    "syncedAt": "2026-12-02T18:33:14.755Z"
   },
   "Custom_Direct_Classical_Port.yaml": {
     "upstream": "84733761d0da0fa0bba9a9f744b74fe564c27d01",
@@ -35,14 +35,14 @@
     "syncedAt": "2026-11-23T09:57:45.380Z"
   },
   "Custom_Direct_IP.yaml": {
-    "upstream": "da200694a2531b9b432dd0541b146b05ba9b51a4",
+    "upstream": "459d6c16bf48be6107d172feb6ba57d7bb25597c",
     "overlay": "dfb0017df226aa41",
-    "syncedAt": "2026-11-23T09:57:45.689Z"
+    "syncedAt": "2026-12-02T18:33:15.504Z"
   },
   "Custom_Proxy_Classical.yaml": {
-    "upstream": "6899b9cbf0af8528bf40fa48d76f64189f02be19",
+    "upstream": "78d8b24d0350211bfecacb5513df88d4db668d80",
     "overlay": "dfb0017df226aa41",
-    "syncedAt": "2026-11-23T09:57:46.039Z"
+    "syncedAt": "2026-12-02T18:33:16.168Z"
   },
   "Custom_Proxy_IP.yaml": {
     "upstream": "b9e05c4cddd854cf138ac191adf996a9e3743b4c",

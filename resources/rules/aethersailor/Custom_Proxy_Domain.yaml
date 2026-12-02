@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Proxy_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Proxy_Domain.yaml
-# upstream blob: 53df2124316f8728ece110f47d32f6e1d6a6fc75
-# total: 17 (upstream 17, extra 0)
+# upstream blob: 20c3c0d17085550b886fbe0af14be2aee3a9a96f
+# total: 20 (upstream 20, extra 0)
 payload:
   - '+.7pzzv.us'
   - '+.arduino.cc'
@@ -20,3 +20,6 @@ payload:
   - '+.services.googleapis.cn'
   - '+.stun.playstation.net'
   - '+.xn--ngstr-lra8j.com'
+  - 'tailscale.com'
+  - 'ts.net'
+  - 'www.tailscale.com'
