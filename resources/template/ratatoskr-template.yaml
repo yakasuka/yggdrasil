@@ -1,18 +1,57 @@
-﻿# proxy-providers:
-#   Ratatoskr:
-#     url: "https://example.com/sub?token=xxxxx"
-#     type: http
-#     interval: 86400
-#     health-check: {enable: true, lazy: true, url: "https://www.gstatic.com/generate_204", interval: 3600, timeout: 10000}
-#     proxy: DIRECT
-
-port: 7890
+﻿port: 7890
 socks-port: 7891
 allow-lan: true
 mode: "rule"
 log-level: "info"
 external-controller: 127.0.0.1:9090
 unified-delay: true
+
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  ipv6: false
+  respect-rules: true
+  fake-ip-filter:
+    - '*.local'
+    - '*.localhost'
+    - '*.lan'
+    - '*.localdomain'
+    - '+.msftconnecttest.com'
+    - '+.msftncsi.com'
+  proxy-server-nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+  nameserver-policy:
+    'geosite:cn':
+      - https://doh.pub/dns-query
+      - https://dns.alidns.com/dns-query
+    'geosite:private':
+      - https://doh.pub/dns-query
+
+tun:
+  enable: true
+  stack: mips
+  auto-route: true
+  auto-detect-interface: true
+  dns-mode: hijack
+  dns-hijack:
+    - any:53
+  strict-route: true
+
+# proxy-providers:
+#   Ratatoskr:
+#     url: "https://example.com/sub?token=xxxxx"
+#     type: http
+#     interval: 86400
+#     health-check: {enable: true, lazy: true, url: "https://www.gstatic.com/generate_204", interval: 3600, timeout: 10000}
+#     proxy: DIRECT
 
 # proxies:
 #  - name: "手动节点1"
