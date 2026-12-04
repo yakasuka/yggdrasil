@@ -17,7 +17,8 @@
       "id": 3,
       "name": "AdGuard Tracking Protection filter",
       "url": "https://filters.adtidy.org/extension/chromium/filters/3.txt",
-      "enabled": true
+      "enabled": false,
+      "note": "Disabled: this is a tracker/privacy list, not ads. In a Clash rule-provider every domain routes through the 广告拦截 group, so selecting DIRECT/节点 pulls legitimate service domains (Google/Alibaba telemetry) onto the wrong route and breaks YouTube/Taobao. Real ad hosts stay covered by filters 2/101/224/11."
     },
     {
       "id": 4,
@@ -239,7 +240,8 @@
       "id": 118,
       "name": "EasyPrivacy",
       "url": "https://filters.adtidy.org/extension/chromium/filters/118.txt",
-      "enabled": true
+      "enabled": false,
+      "note": "Disabled: privacy/tracker list, not ads (see filter 3). Its 43k domains are mostly first-party analytics that must follow normal GEOSITE routing, not the 广告拦截 group."
     },
     {
       "id": 119,

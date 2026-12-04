@@ -322,6 +322,11 @@ const DOMESTIC_SERVICES = [
 ];
 for (const d of DOMESTIC_SERVICES) block.delete(d);
 
+// EasyPrivacy (filter 118) used to carry an @@ exception for this bank's
+// content host. Disabling that privacy list removes the exception, letting
+// AdGuard Base re-block a legitimate host. Restore it here.
+block.delete('content.ingbank.pl');
+
 // No timestamp in the header: identical domains must produce byte-identical
 // files so Actions can skip commits and CDN purges when nothing really changed.
 const sorted = [...block].sort();
