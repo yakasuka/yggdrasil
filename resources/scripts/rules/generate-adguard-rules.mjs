@@ -47,6 +47,11 @@ const CONFIG_HASH = createHash('sha256')
   .slice(0, 16);
 
 const force = process.argv.includes('--force');
+// --offline rebuilds the provider purely from cached parsed domains in state.
+// Useful when the upstream filter host is unreachable but the whitelist / merge
+// logic changed. GitHub Actions never passes this flag, so normal updates are
+// unaffected.
+const offline = process.argv.includes('--offline');
 const hash = (s) => createHash('sha256').update(s).digest('hex');
 const short = (s) => hash(s).slice(0, 16);
 
@@ -151,16 +156,17 @@ async function mapLimit(items, limit, fn) {
 const plans = await mapLimit(FILTERS, 12, async (fid) => {
   const key = `filter_${fid}`;
   const url = `${BASE}/${fid}.txt`;
-  const marker = await upstreamMarker(url);
+  const marker = offline ? null : await upstreamMarker(url);
   const previous = state[key] || {};
   const unchanged =
-    !force &&
+    offline ||
+    (!force &&
     state.meta?.filters === CONFIG_HASH &&
     fs.existsSync(BLOCK_FILE) &&
     marker &&
     previous.etag &&
     marker.etag === previous.etag &&
-    (previous.lastModified || '') === (marker.lastModified || '');
+    (previous.lastModified || '') === (marker.lastModified || ''));
   return { fid, key, url, marker, previous, unchanged };
 });
 
@@ -193,7 +199,7 @@ await mapLimit(todo, 8, async (p) => {
 });
 changed.sort((a, b) => Number(a.split('_')[1]) - Number(b.split('_')[1]));
 
-if (!changed.length) {
+if (!changed.length && !offline) {
   if (process.env.GITHUB_OUTPUT) {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, 'changed=false\nfiles=\n');
   }
@@ -248,6 +254,73 @@ const PLAYBACK_SERVICES = [
   'csi.gstatic.com',                  // client-side playback quality stats
 ];
 for (const d of PLAYBACK_SERVICES) block.delete(d);
+
+// Domestic Alibaba/Taobao/Alipay service & telemetry domains. The AdGuard
+// lists flag these as trackers, but they are served from mainland China. When
+// the "广告拦截" group is set to a proxy node these domains get routed through
+// an overseas node, which stalls Taobao/Tmall/Alipay page loads. Dropping them
+// here lets them fall through to the later GEOSITE,cn / GEOIP,cn DIRECT rules.
+// Pure ad hosts (tanx, alimama, rtb.julang, simba, doubleclick, ...) stay
+// blocked as before.
+const DOMESTIC_SERVICES = [
+  // Taobao / Tmall page assets & APIs
+  'accscdn.m.taobao.com',
+  'amdc.m.taobao.com',
+  'amdcopen.m.taobao.com',
+  'audid-api.taobao.com',
+  'nbsdk-baichuan.taobao.com',
+  'retcode.taobao.com',
+  'wcp.taobao.com',
+  'tunion-api.m.taobao.com',
+  'umengacs.m.taobao.com',
+  'umengjmacs.m.taobao.com',
+  'tce.alicdn.com',
+  // Alibaba telemetry / tracking
+  'adash.m.taobao.com',
+  'adashx.m.taobao.com',
+  'adashx4ae.ut.taobao.com',
+  'adashx4id.ut.taobao.com',
+  'h-adashx.ut.taobao.com',
+  'h-adashx4ae.ut.taobao.com',
+  'h-adashx4id.ut.taobao.com',
+  'adashx.ut.alibaba.com',
+  'h-adashx.ut.alibaba.com',
+  'aplus.alibaba.com',
+  'stat.alibaba.com',
+  'tdum.alibaba.com',
+  'tracelog.www.alibaba.com',
+  'dmtracking2.alibaba.com',
+  'cmap.alibaba.com',
+  'fourier.alibaba.com',
+  'fourier.taobao.com',
+  // Alibaba Cloud / OSS (mainland regions)
+  'acjs.aliyun.com',
+  'adash.man.aliyuncs.com',
+  'adash-emas.cn-hangzhou.aliyuncs.com',
+  'beacon-api.aliyuncs.com',
+  'log.aliyuncs.com',
+  'rum.aliyuncs.com',
+  'first-hufu.oss-cn-shanghai.aliyuncs.com',
+  'free-cdn.oss-cn-shanghai.aliyuncs.com',
+  'jpg1.oss-cn-beijing.aliyuncs.com',
+  'jun01.oss-cn-beijing.aliyuncs.com',
+  'tmea116.oss-cn-beijing.aliyuncs.com',
+  'video231.oss-cn-beijing.aliyuncs.com',
+  'mobantong.oss-cn-hangzhou.aliyuncs.com',
+  'www5.oss-cn-hangzhou.aliyuncs.com',
+  'shaquevip.oss-cn-zhangjiakou.aliyuncs.com',
+  'images.info.alibabacloud.com',
+  // Alipay logging / monitoring
+  'collect.alipay.com',
+  'loggw.alipay.com',
+  'loggw.alipay.com.cn',
+  'loggw-ex.alipay.com',
+  'loggw-exsdk.alipay.com',
+  'loggw.alipaydns.com',
+  'openmonitor.alipay.com',
+  'openmonitor.alipay-eco.com',
+];
+for (const d of DOMESTIC_SERVICES) block.delete(d);
 
 // No timestamp in the header: identical domains must produce byte-identical
 // files so Actions can skip commits and CDN purges when nothing really changed.
