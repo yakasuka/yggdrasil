@@ -4,7 +4,7 @@
 # Upstream: https://filters.adtidy.org/extension/chromium/filters/<id>.txt
 #   <id> is a filter number (e.g. 2.txt), not a literal URL.
 # Scope: whole-domain blocks only; path/modifier rules and exceptions excluded.
-# Domains: 214809
+# Domains: 214818
 
 payload:
   - '0-02.net'
@@ -1457,6 +1457,7 @@ payload:
   - '2haxnvf7i.com'
   - '2hj425wq9h5ykiu.cyou'
   - '2hlcovn7n.com'
+  - '2hmqmu59nulbhhxutpl4ty9.cfd'
   - '2hpb1i5th.de'
   - '2hpemrlhxb5muukztn.cfd'
   - '2hqxy07fw.com'
@@ -23889,6 +23890,7 @@ payload:
   - 'azwkjjkvzjlbj.top'
   - 'azwucq.locservice.fr'
   - 'azwxpp.nequittezpas.jp'
+  - 'azxcljvmqsmjl.website'
   - 'azxgujecbqaip.space'
   - 'azxhnt.uniformadvantage.com'
   - 'azygotesonless.com'
@@ -28050,6 +28052,7 @@ payload:
   - 'boundlessveil.com'
   - 'boundscotch.qpon'
   - 'bountyketchup.com'
+  - 'bouragepiuriwastrie.cyou'
   - 'bourbonoutline.com'
   - 'bourgeon4turf.goaserv.com'
   - 'bourrepardale.com'
@@ -31690,6 +31693,7 @@ payload:
   - 'cashlayer.com'
   - 'cashmaneenthusiastic.com'
   - 'cashmereabove.com'
+  - 'cashnamlwivte.space'
   - 'cashonline.goasrv.com'
   - 'cashprom.ru'
   - 'cashtrafic.com'
@@ -58063,6 +58067,7 @@ payload:
   - 'eqmlxrnvioogj.space'
   - 'eqnkinsmpktcy.online'
   - 'eqnotxuqkusml.online'
+  - 'eqnylgdftigke.website'
   - 'eqocincfsnhdx.online'
   - 'eqodnmjyvanim.space'
   - 'eqojdtfdfbtie.site'
@@ -80459,6 +80464,7 @@ payload:
   - 'hzmogejppupou.space'
   - 'hznenxxzupeym.site'
   - 'hznqeqcxqbanh.website'
+  - 'hzoebyponmdwz.space'
   - 'hzoouw.s-re.jp'
   - 'hzpghqkvzrenc.online'
   - 'hzpxre.diariogol.com'
@@ -85700,6 +85706,7 @@ payload:
   - 'iwgmhjofkarqq.website'
   - 'iwgsincqiidjv.site'
   - 'iwgtxtpyuxnoi.site'
+  - 'iwhdxopdaqowh.online'
   - 'iwhzhi.packstyle.jp'
   - 'iwidhitjlsknb.site'
   - 'iwisalgoman.com'
@@ -117819,6 +117826,7 @@ payload:
   - 'nghnbogvkojlk.space'
   - 'ngicwqnazmecv.online'
   - 'ngintip-rong.goaserv.com'
+  - 'ngipmho6mbh1numgk.rest'
   - 'ngjjt.havaianas.com'
   - 'ngjmbezvfwwmf.website'
   - 'ngksmiemlxfik.website'
@@ -131013,6 +131021,7 @@ payload:
   - 'qantartriace.com'
   - 'qanuyoltdrnej.site'
   - 'qanwfsrmvcoco.online'
+  - 'qaoofwzqifvpk.site'
   - 'qaorskqjktdeb.site'
   - 'qapjkooqhbcb.com'
   - 'qapolf.partylights.com'
