@@ -233,6 +233,22 @@ for (const d of allow) block.delete(d);
 // and lock the user out of fetching filters when REJECT is enabled.
 for (const d of ['adtidy.org', 'filters.adtidy.org']) block.delete(d);
 
+// Service domains that the filter lists flag as trackers but that YouTube's
+// player actually needs. They are harmless under REJECT (ads just get skipped)
+// but break playback when the "广告拦截" group is set to DIRECT: the domains
+// then route through the domestic connection and Google endpoints time out.
+// Dropping them here lets them fall through to the later GEOSITE,youtube /
+// GEOSITE,google rules, which follow the user's chosen proxy. Pure ad hosts
+// (doubleclick, googlesyndication, adservice, ...) stay blocked as before.
+const PLAYBACK_SERVICES = [
+  's.youtube.com',                    // player telemetry / watch-time reports
+  's2.youtube.com',                   // secondary player telemetry
+  'imasdk.googleapis.com',            // IMA ad SDK the player initialises
+  'fundingchoicesmessages.google.com',// consent message shown before playback
+  'csi.gstatic.com',                  // client-side playback quality stats
+];
+for (const d of PLAYBACK_SERVICES) block.delete(d);
+
 // No timestamp in the header: identical domains must produce byte-identical
 // files so Actions can skip commits and CDN purges when nothing really changed.
 const sorted = [...block].sort();
