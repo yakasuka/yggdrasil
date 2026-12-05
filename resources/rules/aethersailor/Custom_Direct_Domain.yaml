@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: df3745790e7d4e3cae677a7f5b4d75142da7629e
-# total: 1485 (upstream 1472, extra 13)
+# upstream blob: ee21a8aa3884b4a32ef69b3fb9a863d67f0aa648
+# total: 1490 (upstream 1477, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -288,6 +288,7 @@ payload:
   - '+.cloudseekr.com'
   - '+.cmbc.run'
   - '+.cmhk.com'
+  - '+.cmrh.com'
   - '+.cn-music.mefun.vip'
   - '+.cnb.space'
   - '+.cocav.com'
@@ -305,6 +306,7 @@ payload:
   - '+.cqnbmarathon.com'
   - '+.crrcgo.cc'
   - '+.crtyhr.com'
+  - '+.csasnet.net'
   - '+.csqaq.com'
   - '+.csrqoa.com'
   - '+.ctzpj.com'
@@ -834,6 +836,7 @@ payload:
   - '+.mulingyuer.com'
   - '+.myfenghua.com'
   - '+.mykuaidi.com'
+  - '+.mynocode.host'
   - '+.myrny.xin'
   - '+.myshopex.com'
   - '+.mystery0.vip'
@@ -1298,6 +1301,7 @@ payload:
   - '+.yicaiykt.com'
   - '+.yikeapi.com'
   - '+.yingshi.dog'
+  - '+.yinuofuli.com'
   - '+.yishares.com'
   - '+.yiso.fun'
   - '+.yixc.com'
@@ -1312,6 +1316,7 @@ payload:
   - '+.yojoy.vip'
   - '+.yongyu.xyz'
   - '+.yooc.me'
+  - '+.yoouxuan.com'
   - '+.youkuimg.icu'
   - '+.youqian.pro'
   - '+.youzhiyouxing.com'
