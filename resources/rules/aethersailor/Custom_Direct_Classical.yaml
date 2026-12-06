@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 0aa7698e9d6f27827398a4d9c69a5bb43bff2cc9
-# total: 1680 (upstream 1680, extra 0)
+# upstream blob: f6000450bfbe469926b926d7ce687de7e15ddd1c
+# total: 1684 (upstream 1684, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -225,6 +225,7 @@ payload:
   - 'DOMAIN-SUFFIX,adobe.com'
   - 'DOMAIN-SUFFIX,adosmo.com'
   - 'DOMAIN-SUFFIX,adsmart.cc'
+  - 'DOMAIN-SUFFIX,adyunyi.com'
   - 'DOMAIN-SUFFIX,afeica.com'
   - 'DOMAIN-SUFFIX,afuns.me'
   - 'DOMAIN-SUFFIX,agag.pp.ua'
@@ -781,6 +782,7 @@ payload:
   - 'DOMAIN-SUFFIX,jspvz.com'
   - 'DOMAIN-SUFFIX,jtti.cc'
   - 'DOMAIN-SUFFIX,juantui.com'
+  - 'DOMAIN-SUFFIX,jufenba.com'
   - 'DOMAIN-SUFFIX,julebu.co'
   - 'DOMAIN-SUFFIX,jxjktzjt.com'
   - 'DOMAIN-SUFFIX,jxpp.com'
@@ -1172,6 +1174,7 @@ payload:
   - 'DOMAIN-SUFFIX,szfx.top'
   - 'DOMAIN-SUFFIX,szmtzd.com'
   - 'DOMAIN-SUFFIX,sztopten.com'
+  - 'DOMAIN-SUFFIX,szyfyy.com'
   - 'DOMAIN-SUFFIX,szyrtech.com'
   - 'DOMAIN-SUFFIX,taichuansmart.com'
   - 'DOMAIN-SUFFIX,tailgdd.com'
@@ -1357,6 +1360,7 @@ payload:
   - 'DOMAIN-SUFFIX,xiuxitong.com'
   - 'DOMAIN-SUFFIX,xiwang.com'
   - 'DOMAIN-SUFFIX,xixih.cc'
+  - 'DOMAIN-SUFFIX,xkdaili.com'
   - 'DOMAIN-SUFFIX,xkkapk.com'
   - 'DOMAIN-SUFFIX,xmearth.online'
   - 'DOMAIN-SUFFIX,xmsnh.com'

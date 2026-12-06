@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: ee21a8aa3884b4a32ef69b3fb9a863d67f0aa648
-# total: 1490 (upstream 1477, extra 13)
+# upstream blob: bc12ec5be1d2dcec7f950f0f0a1a9401b1267770
+# total: 1494 (upstream 1481, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -128,6 +128,7 @@ payload:
   - '+.adobe.com'
   - '+.adosmo.com'
   - '+.adsmart.cc'
+  - '+.adyunyi.com'
   - '+.afeica.com'
   - '+.afuns.me'
   - '+.agag.pp.ua'
@@ -684,6 +685,7 @@ payload:
   - '+.jspvz.com'
   - '+.jtti.cc'
   - '+.juantui.com'
+  - '+.jufenba.com'
   - '+.julebu.co'
   - '+.jxjktzjt.com'
   - '+.jxpp.com'
@@ -1075,6 +1077,7 @@ payload:
   - '+.szfx.top'
   - '+.szmtzd.com'
   - '+.sztopten.com'
+  - '+.szyfyy.com'
   - '+.szyrtech.com'
   - '+.taichuansmart.com'
   - '+.tailgdd.com'
@@ -1260,6 +1263,7 @@ payload:
   - '+.xiuxitong.com'
   - '+.xiwang.com'
   - '+.xixih.cc'
+  - '+.xkdaili.com'
   - '+.xkkapk.com'
   - '+.xmearth.online'
   - '+.xmsnh.com'
