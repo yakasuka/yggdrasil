@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 8e8bc9468a3e8b108ae4e258c8112af6050000de
-# total: 1701 (upstream 1701, extra 0)
+# upstream blob: 0d000c4f0d0ac130281ccba7d9cc02174dd87a4b
+# total: 1704 (upstream 1704, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -518,6 +518,7 @@ payload:
   - 'DOMAIN-SUFFIX,fm-vip.com'
   - 'DOMAIN-SUFFIX,fnspeed.net'
   - 'DOMAIN-SUFFIX,fofuai.com'
+  - 'DOMAIN-SUFFIX,fosunxcz.com'
   - 'DOMAIN-SUFFIX,founderyt.com'
   - 'DOMAIN-SUFFIX,fowep.com'
   - 'DOMAIN-SUFFIX,freetv.top'
@@ -1066,6 +1067,7 @@ payload:
   - 'DOMAIN-SUFFIX,qmeng.top'
   - 'DOMAIN-SUFFIX,qmpx.net'
   - 'DOMAIN-SUFFIX,qpe27.top'
+  - 'DOMAIN-SUFFIX,qqzeng.com'
   - 'DOMAIN-SUFFIX,qswpt.com'
   - 'DOMAIN-SUFFIX,quanxinfu.com'
   - 'DOMAIN-SUFFIX,quanzhua.com'
@@ -1173,6 +1175,7 @@ payload:
   - 'DOMAIN-SUFFIX,suto.top'
   - 'DOMAIN-SUFFIX,suu-fun.com'
   - 'DOMAIN-SUFFIX,suyur.com'
+  - 'DOMAIN-SUFFIX,svenson.vip'
   - 'DOMAIN-SUFFIX,svyun.com'
   - 'DOMAIN-SUFFIX,sxdidc.com'
   - 'DOMAIN-SUFFIX,sxjd.ink'
