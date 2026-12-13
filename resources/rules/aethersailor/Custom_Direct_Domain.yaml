@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 6118accc562690e13eec30c1d5aa9016457eb055
-# total: 1546 (upstream 1533, extra 13)
+# upstream blob: ebb1b58fc12a9417e4a38dd6c07a821da86b47d8
+# total: 1548 (upstream 1535, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -177,6 +177,7 @@ payload:
   - '+.aocdisplays.com'
   - '+.aoxox.com'
   - '+.ap-leasing.com'
+  - '+.apicx.asia'
   - '+.apm-log-upload-os.hoyoverse.com'
   - '+.appracle.com'
   - '+.aqtwwx.net'
@@ -904,6 +905,7 @@ payload:
   - '+.oceando.cloud'
   - '+.oemdss.com'
   - '+.ohdnhxj.com'
+  - '+.oiapi.net'
   - '+.ok321.top'
   - '+.omq.cc'
   - '+.onebuygz.com'
