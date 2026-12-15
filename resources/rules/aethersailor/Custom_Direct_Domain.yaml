@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 770497a66030149ce99567216cda0a7052ff5753
-# total: 1553 (upstream 1540, extra 13)
+# upstream blob: dd45f8bc9822457bb920738614b183c9facc207e
+# total: 1555 (upstream 1542, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -566,6 +566,7 @@ payload:
   - '+.hdcm00.com'
   - '+.heifeichixu.com'
   - '+.heiliao.com'
+  - '+.hellotalk.com'
   - '+.hexieark.com'
   - '+.hexiny.com'
   - '+.heysida.com'
@@ -1231,6 +1232,7 @@ payload:
   - '+.vv1865.com'
   - '+.vvhan.com'
   - '+.wallecube.com'
+  - '+.wanxinggames.com'
   - '+.wanzd.com'
   - '+.warmheart.top'
   - '+.wawo.cc'
