@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 29b919c8d2ceac4f156585d9ce5d7e6d11841015
-# total: 1567 (upstream 1554, extra 13)
+# upstream blob: 19ca544cc5a859754a6b36c1fafec9948a59a530
+# total: 1569 (upstream 1556, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -945,6 +945,7 @@ payload:
   - '+.packertec.com'
   - '+.paijitang.com'
   - '+.pailedi.com'
+  - '+.panel-tag.com'
   - '+.panjue.com'
   - '+.panso.vip'
   - '+.paojiaoyun.com'
@@ -1091,6 +1092,7 @@ payload:
   - '+.skxvc.com'
   - '+.skyts.net'
   - '+.smartbed.ink'
+  - '+.smartpanle.com'
   - '+.smartryan.com'
   - '+.smw9t0a.cc'
   - '+.snfox.com'
