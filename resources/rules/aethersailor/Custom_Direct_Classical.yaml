@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: c0dcf58685b8c84f85c6805663ccfd55dcc9f8df
-# total: 1765 (upstream 1765, extra 0)
+# upstream blob: 9e35e9389fad086690f32bb89713de1f8180ef72
+# total: 1770 (upstream 1770, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -339,6 +339,7 @@ payload:
   - 'DOMAIN-SUFFIX,bsbsb.top'
   - 'DOMAIN-SUFFIX,btgpy.com'
   - 'DOMAIN-SUFFIX,btsel5g.cc'
+  - 'DOMAIN-SUFFIX,bua.pp.ua'
   - 'DOMAIN-SUFFIX,bunny.net'
   - 'DOMAIN-SUFFIX,bvmlt.top'
   - 'DOMAIN-SUFFIX,bxjddjt.com'
@@ -743,6 +744,7 @@ payload:
   - 'DOMAIN-SUFFIX,iadlioo.com'
   - 'DOMAIN-SUFFIX,ibnjl.shop'
   - 'DOMAIN-SUFFIX,ibwm5lynb6.com'
+  - 'DOMAIN-SUFFIX,iceawa.com'
   - 'DOMAIN-SUFFIX,ichongjiayuan.com'
   - 'DOMAIN-SUFFIX,icitycdn.com'
   - 'DOMAIN-SUFFIX,icvcs.com'
@@ -910,6 +912,7 @@ payload:
   - 'DOMAIN-SUFFIX,luxiangwu.com'
   - 'DOMAIN-SUFFIX,lw5.co'
   - 'DOMAIN-SUFFIX,lx51ib3szv.cc'
+  - 'DOMAIN-SUFFIX,lybua.top'
   - 'DOMAIN-SUFFIX,lyihub.com'
   - 'DOMAIN-SUFFIX,lyilife.com'
   - 'DOMAIN-SUFFIX,lzgame.top'
@@ -1323,6 +1326,7 @@ payload:
   - 'DOMAIN-SUFFIX,ulife.group'
   - 'DOMAIN-SUFFIX,uploadlog.com'
   - 'DOMAIN-SUFFIX,upoem1.com'
+  - 'DOMAIN-SUFFIX,uqitong.top'
   - 'DOMAIN-SUFFIX,us.ci'
   - 'DOMAIN-SUFFIX,v-koolsh.com'
   - 'DOMAIN-SUFFIX,vanjee.net'
@@ -1507,6 +1511,7 @@ payload:
   - 'DOMAIN-SUFFIX,yuanqidesk3.com'
   - 'DOMAIN-SUFFIX,yueti.vip'
   - 'DOMAIN-SUFFIX,yueyouqu.com'
+  - 'DOMAIN-SUFFIX,yukaidi.top'
   - 'DOMAIN-SUFFIX,yunchen888.com'
   - 'DOMAIN-SUFFIX,yunqin.online'
   - 'DOMAIN-SUFFIX,yunzuoye.net'
