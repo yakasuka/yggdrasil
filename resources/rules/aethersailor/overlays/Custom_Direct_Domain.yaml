@@ -17,8 +17,8 @@ payload:
   - '+.st.dl.eccdnx.com'
   - '+.xz.pphimalayanrt.com'
   - '+.content.steamchina.com'
-  - '+.steamcommunity-a.akamaihd.net'
 
   # ── 下载 CDN 通配兜底（含 cache*-*.steamcontent.com 香港/东京节点）──
   - '+.steamcontent.com'
   - '+.steamcdn-a.akamaihd.net'
+  - 'store.steampowered.com'               # Store only.

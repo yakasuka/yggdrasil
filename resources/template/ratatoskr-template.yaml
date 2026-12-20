@@ -148,6 +148,7 @@ rules:
 
   - RULE-SET,📦 Cargo Downloads,📦 下载均衡
 
+  - 'AND,((GEOSITE,steam),(RULE-SET,🪐 Orbit Domain)),🎚️ 节点选择'
   - RULE-SET,🪐 Astra Domain,DIRECT
   - RULE-SET,🔮 Prism IP,DIRECT
 

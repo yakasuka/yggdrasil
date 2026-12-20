@@ -1580,6 +1580,6 @@ payload:
   - '+.st.dl.eccdnx.com'
   - '+.xz.pphimalayanrt.com'
   - '+.content.steamchina.com'
-  - '+.steamcommunity-a.akamaihd.net'
   - '+.steamcontent.com'
   - '+.steamcdn-a.akamaihd.net'
+  - 'store.steampowered.com'

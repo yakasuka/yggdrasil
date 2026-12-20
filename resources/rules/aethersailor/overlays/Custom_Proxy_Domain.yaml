@@ -3,3 +3,6 @@
 #   - '+.my-proxy-domain.com'
 # 注意：domain 类型只能放域名，不能放 DST-PORT / IP-CIDR。
 payload:
+  - '+.steamcommunity.com'
+  - 'steamcommunity-a.akamaihd.net'
+  - 'login.steampowered.com'
