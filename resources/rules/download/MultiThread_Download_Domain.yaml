@@ -1,2 +1,11 @@
 payload:
   - +.cdn.hf.co
+  # Hugging Face file transfers
+  - 'cdn-lfs-us-1.hf.co'
+  - 'cdn-lfs-eu-1.hf.co'
+  - 'transfer.xethub.hf.co'
+  - 'transfer.xethub-eu.hf.co'
+  - 'cas-bridge.xethub.hf.co'
+  # Civitai model file storage
+  - 'b2.civitai.com'
+  - 'civitai-delivery-worker-prod.5ac0637cfd0766c97916cefa3764fbdf.r2.cloudflarestorage.com'
