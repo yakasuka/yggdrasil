@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 938dedcc92c591e530560548160d514484721e7e
-# total: 1582 (upstream 1569, extra 13)
+# upstream blob: 953dbd1181db6f8405a60838282d0da5aec24c74
+# total: 1589 (upstream 1576, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -439,6 +439,7 @@ payload:
   - '+.fjdejing.com'
   - '+.fjpit.com'
   - '+.flingtrainer.com'
+  - '+.flova.tv'
   - '+.fm-vip.com'
   - '+.fnspeed.net'
   - '+.fofuai.com'
@@ -693,6 +694,7 @@ payload:
   - '+.itptg.com'
   - '+.itui.cc'
   - '+.iya365.com'
+  - '+.izatcloud.net'
   - '+.jahwaec.com'
   - '+.jbsy20riz9.com'
   - '+.jduoduo.com'
@@ -820,6 +822,7 @@ payload:
   - '+.lybua.top'
   - '+.lyihub.com'
   - '+.lyilife.com'
+  - '+.lyxx.store'
   - '+.lzgame.top'
   - '+.m-team.cc'
   - '+.m-team.io'
@@ -1001,6 +1004,7 @@ payload:
   - '+.qdgsny.com'
   - '+.qianfan.app'
   - '+.qiankunshopping.com'
+  - '+.qianliu.com'
   - '+.qianuni.com'
   - '+.qianxuecloud.com'
   - '+.qianxueyunke.com'
@@ -1139,6 +1143,7 @@ payload:
   - '+.sxjd.ink'
   - '+.sxjiabeide.com'
   - '+.sxjkj22.top'
+  - '+.sxjx.fun'
   - '+.sxlljm.com'
   - '+.sxstczx.com'
   - '+.sy1.top'
@@ -1323,6 +1328,7 @@ payload:
   - '+.xiaochuanyun.com'
   - '+.xiaodingfang.com'
   - '+.xiaokuai.com'
+  - '+.xiaokuaicdn.com'
   - '+.xiaolikj.online'
   - '+.xiaomaicn.com'
   - '+.xiaoxia.vip'
@@ -1346,6 +1352,7 @@ payload:
   - '+.xixih.cc'
   - '+.xkdaili.com'
   - '+.xkkapk.com'
+  - '+.xmcys.top'
   - '+.xmearth.online'
   - '+.xmsnh.com'
   - '+.xn--4kq62z5rby2qupq9ub.top'
