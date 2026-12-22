@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: ac90145e42b87a256b5d5746bbe16b5307f5c8fa
-# total: 1780 (upstream 1780, extra 0)
+# upstream blob: bab176c03dea3415ce7309f111bb3b345d3d6d20
+# total: 1783 (upstream 1783, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -103,6 +103,7 @@ payload:
   - 'DOMAIN-SUFFIX,00333118.com'
   - 'DOMAIN-SUFFIX,0044696.com'
   - 'DOMAIN-SUFFIX,028zk01.net'
+  - 'DOMAIN-SUFFIX,029xxj.com'
   - 'DOMAIN-SUFFIX,03241119.xyz'
   - 'DOMAIN-SUFFIX,03917003.com'
   - 'DOMAIN-SUFFIX,04805545.com'
@@ -299,6 +300,7 @@ payload:
   - 'DOMAIN-SUFFIX,azpromotion.com'
   - 'DOMAIN-SUFFIX,azurpromilia.com'
   - 'DOMAIN-SUFFIX,b675211.com'
+  - 'DOMAIN-SUFFIX,b7du3wmxlz.com'
   - 'DOMAIN-SUFFIX,b7f3192.com'
   - 'DOMAIN-SUFFIX,ba-hospital.com'
   - 'DOMAIN-SUFFIX,babawar.com'
@@ -518,6 +520,7 @@ payload:
   - 'DOMAIN-SUFFIX,fb71ef91e1014.beer'
   - 'DOMAIN-SUFFIX,fdfinvoice.com'
   - 'DOMAIN-SUFFIX,feihengip.com'
+  - 'DOMAIN-SUFFIX,feilingheit.com'
   - 'DOMAIN-SUFFIX,feiniaobt.com'
   - 'DOMAIN-SUFFIX,feiniugo.com'
   - 'DOMAIN-SUFFIX,feiyujiaju.com'
