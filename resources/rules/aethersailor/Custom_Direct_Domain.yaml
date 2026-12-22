@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: b00fb7dd56ebb2768e3d84afc5e7aac4f2a1cbf9
-# total: 1594 (upstream 1581, extra 13)
+# upstream blob: d10417ba63e4fd148b6b7a9841c630c6bc2cf0db
+# total: 1598 (upstream 1585, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -330,6 +330,7 @@ payload:
   - '+.cqhy.fun'
   - '+.cqjypg.com'
   - '+.cqnbmarathon.com'
+  - '+.cqshean.com'
   - '+.crrcgo.cc'
   - '+.crtyhr.com'
   - '+.csasnet.net'
@@ -430,6 +431,7 @@ payload:
   - '+.feiyujiaju.com'
   - '+.feizhiyi.com'
   - '+.fengda.me'
+  - '+.fengmian001.com'
   - '+.fengsutb.com'
   - '+.fenno.ai'
   - '+.fexsqz.com'
@@ -555,6 +557,7 @@ payload:
   - '+.gxnnxsqy.top'
   - '+.gxqmeiwujun.com'
   - '+.gxrke1715.com'
+  - '+.gyycgkb.com'
   - '+.gzjkoa.com'
   - '+.gzybao.com'
   - '+.h5bqb.top'
@@ -1029,6 +1032,7 @@ payload:
   - '+.qswpt.com'
   - '+.quanxinfu.com'
   - '+.quanzhua.com'
+  - '+.qushuiyin.ink'
   - '+.quwan.co'
   - '+.quxuanshu.com'
   - '+.qweapi.com'

@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 962714fa5e3cffead0314ecf1c1c1ee1e1511f8a
-# total: 1784 (upstream 1784, extra 0)
+# upstream blob: e8cfac0ef23fed1b50f52b889d2c6302b7f9f7c3
+# total: 1788 (upstream 1788, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -427,6 +427,7 @@ payload:
   - 'DOMAIN-SUFFIX,cqhy.fun'
   - 'DOMAIN-SUFFIX,cqjypg.com'
   - 'DOMAIN-SUFFIX,cqnbmarathon.com'
+  - 'DOMAIN-SUFFIX,cqshean.com'
   - 'DOMAIN-SUFFIX,crrcgo.cc'
   - 'DOMAIN-SUFFIX,crtyhr.com'
   - 'DOMAIN-SUFFIX,csasnet.net'
@@ -527,6 +528,7 @@ payload:
   - 'DOMAIN-SUFFIX,feiyujiaju.com'
   - 'DOMAIN-SUFFIX,feizhiyi.com'
   - 'DOMAIN-SUFFIX,fengda.me'
+  - 'DOMAIN-SUFFIX,fengmian001.com'
   - 'DOMAIN-SUFFIX,fengsutb.com'
   - 'DOMAIN-SUFFIX,fenno.ai'
   - 'DOMAIN-SUFFIX,fexsqz.com'
@@ -652,6 +654,7 @@ payload:
   - 'DOMAIN-SUFFIX,gxnnxsqy.top'
   - 'DOMAIN-SUFFIX,gxqmeiwujun.com'
   - 'DOMAIN-SUFFIX,gxrke1715.com'
+  - 'DOMAIN-SUFFIX,gyycgkb.com'
   - 'DOMAIN-SUFFIX,gzjkoa.com'
   - 'DOMAIN-SUFFIX,gzybao.com'
   - 'DOMAIN-SUFFIX,h5bqb.top'
@@ -1126,6 +1129,7 @@ payload:
   - 'DOMAIN-SUFFIX,qswpt.com'
   - 'DOMAIN-SUFFIX,quanxinfu.com'
   - 'DOMAIN-SUFFIX,quanzhua.com'
+  - 'DOMAIN-SUFFIX,qushuiyin.ink'
   - 'DOMAIN-SUFFIX,quwan.co'
   - 'DOMAIN-SUFFIX,quxuanshu.com'
   - 'DOMAIN-SUFFIX,qweapi.com'
