@@ -1,8 +1,8 @@
 {
   "Custom_Direct_Domain.yaml": {
-    "upstream": "7b29d6567e819509bd870425b6c40659af39e258",
+    "upstream": "4267d15d82eb9b5be7663bd9c6d73677930cdf62",
     "overlay": "6e68867ac4d4db91",
-    "syncedAt": "2026-12-23T06:35:32.166Z"
+    "syncedAt": "2026-12-24T00:05:18.009Z"
   },
   "Custom_Direct_Classical_IP.yaml": {
     "upstream": "5613e0bb11224dbbaa35f97db7779c2c4c6f42b7",
@@ -25,9 +25,9 @@
     "syncedAt": "2026-11-06T08:35:56.677Z"
   },
   "Custom_Direct_Classical.yaml": {
-    "upstream": "3cb92a9365316885109c91d4c699e49c14037cf8",
+    "upstream": "20d0dadf11de54a019ac177a7c92d636dd996a3b",
     "overlay": "dfb0017df226aa41",
-    "syncedAt": "2026-12-23T06:35:31.696Z"
+    "syncedAt": "2026-12-24T00:05:17.540Z"
   },
   "Custom_Direct_Classical_Port.yaml": {
     "upstream": "84733761d0da0fa0bba9a9f744b74fe564c27d01",

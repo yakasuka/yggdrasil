@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 7b29d6567e819509bd870425b6c40659af39e258
-# total: 1601 (upstream 1588, extra 13)
+# upstream blob: 4267d15d82eb9b5be7663bd9c6d73677930cdf62
+# total: 1606 (upstream 1593, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -154,6 +154,7 @@ payload:
   - '+.aidien.fun'
   - '+.aidream.website'
   - '+.aigodlike.com'
+  - '+.aimes-soft.com'
   - '+.ainfinit.com'
   - '+.aisnogames.com'
   - '+.aistudio-app.com'
@@ -283,6 +284,7 @@ payload:
   - '+.chatlabs.net'
   - '+.chaxunjiao.com'
   - '+.chaz.fun'
+  - '+.chem-99.com'
   - '+.chengguo4.com'
   - '+.chengguodj.com'
   - '+.chenyuxia.com'
@@ -583,6 +585,7 @@ payload:
   - '+.hclassplatform.com'
   - '+.hdbz.net'
   - '+.hdcm00.com'
+  - '+.hddtool.com'
   - '+.heifeichixu.com'
   - '+.heiliao.com'
   - '+.hellotalk.com'
@@ -837,6 +840,7 @@ payload:
   - '+.machtalk.net'
   - '+.manbangcredit.com'
   - '+.manfuz.co'
+  - '+.maoyumeng.club'
   - '+.maticooads.com'
   - '+.maxdo.tech'
   - '+.mayihttp.com'
@@ -879,6 +883,7 @@ payload:
   - '+.miraiemby.com'
   - '+.misoso.cc'
   - '+.mixly.org'
+  - '+.mmlinux.com'
   - '+.mobai.sbs'
   - '+.mobbananagame.com'
   - '+.mochadj.com'
