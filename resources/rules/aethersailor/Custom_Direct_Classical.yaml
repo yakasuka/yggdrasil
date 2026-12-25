@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 3bcbab9b7cb1a00f1da262306a7371f7ebccd8c2
-# total: 1798 (upstream 1798, extra 0)
+# upstream blob: 3ffd76de0e339f2f8285ad12563bf2c19d0df608
+# total: 1801 (upstream 1801, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -785,6 +785,7 @@ payload:
   - 'DOMAIN-SUFFIX,infistar.cc'
   - 'DOMAIN-SUFFIX,initaq.com'
   - 'DOMAIN-SUFFIX,inmobicdn.net'
+  - 'DOMAIN-SUFFIX,inout.top'
   - 'DOMAIN-SUFFIX,inte.net'
   - 'DOMAIN-SUFFIX,ioapk.com'
   - 'DOMAIN-SUFFIX,iosgujian.com'
@@ -1513,6 +1514,7 @@ payload:
   - 'DOMAIN-SUFFIX,yifanera.com'
   - 'DOMAIN-SUFFIX,yikeapi.com'
   - 'DOMAIN-SUFFIX,yilihui.com'
+  - 'DOMAIN-SUFFIX,yingmuwl.com'
   - 'DOMAIN-SUFFIX,yingshi.dog'
   - 'DOMAIN-SUFFIX,yinuofuli.com'
   - 'DOMAIN-SUFFIX,yishares.com'
@@ -1574,6 +1576,7 @@ payload:
   - 'DOMAIN-SUFFIX,zjjslawyer.com'
   - 'DOMAIN-SUFFIX,zjshulong.com'
   - 'DOMAIN-SUFFIX,zjxhedu.com'
+  - 'DOMAIN-SUFFIX,zjxingyun.xin'
   - 'DOMAIN-SUFFIX,zllinks.com'
   - 'DOMAIN-SUFFIX,zmaticoo.com'
   - 'DOMAIN-SUFFIX,zmis.me'
