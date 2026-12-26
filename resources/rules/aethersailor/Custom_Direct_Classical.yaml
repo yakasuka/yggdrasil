@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 16bd28e2c1cd15846ae5083a9c271ef23c12a888
-# total: 1810 (upstream 1810, extra 0)
+# upstream blob: 89f11e053d23b05554ae544b3e5661dbae94cd04
+# total: 1813 (upstream 1813, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -406,6 +406,7 @@ payload:
   - 'DOMAIN-SUFFIX,cilikongjian.com'
   - 'DOMAIN-SUFFIX,cilizhai.net'
   - 'DOMAIN-SUFFIX,cindy.app'
+  - 'DOMAIN-SUFFIX,ciweiyunyin.com'
   - 'DOMAIN-SUFFIX,ciyuancenter.cc'
   - 'DOMAIN-SUFFIX,ckbf88.com'
   - 'DOMAIN-SUFFIX,claisly.com'
@@ -514,6 +515,7 @@ payload:
   - 'DOMAIN-SUFFIX,epark.cc'
   - 'DOMAIN-SUFFIX,epg.aptv.app'
   - 'DOMAIN-SUFFIX,epg.v1.mk'
+  - 'DOMAIN-SUFFIX,eprintsw.com'
   - 'DOMAIN-SUFFIX,erocraft.com'
   - 'DOMAIN-SUFFIX,et0731.com'
   - 'DOMAIN-SUFFIX,everdrawing.com'
@@ -1325,6 +1327,7 @@ payload:
   - 'DOMAIN-SUFFIX,tnas.link'
   - 'DOMAIN-SUFFIX,tnas.online'
   - 'DOMAIN-SUFFIX,tongkask.com'
+  - 'DOMAIN-SUFFIX,tongpubg.cloud'
   - 'DOMAIN-SUFFIX,tongxids.com'
   - 'DOMAIN-SUFFIX,tool56.com'
   - 'DOMAIN-SUFFIX,topkee.com'
