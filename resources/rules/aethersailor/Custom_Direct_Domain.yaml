@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: ef334103a33da8b30aceded03facb1b48a9ab86a
-# total: 1611 (upstream 1598, extra 13)
+# upstream blob: fb69da3cbe69ed2ff4c13ca599d8576c401dafa1
+# total: 1620 (upstream 1607, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -62,6 +62,7 @@ payload:
   - '+.44nc.com'
   - '+.477zw3.com'
   - '+.4942.cc'
+  - '+.4ae8xsq18s.com'
   - '+.4kgj.com'
   - '+.4kzn.cc'
   - '+.4xiaoshuo.org'
@@ -108,6 +109,7 @@ payload:
   - '+.88923531.com'
   - '+.88996api.cloud'
   - '+.8dks.com'
+  - '+.8gynq2b.cc'
   - '+.8kc.top'
   - '+.8quan.com'
   - '+.8x14khzwmi.com'
@@ -254,6 +256,7 @@ payload:
   - '+.bxlsj.com'
   - '+.byyang.top'
   - '+.byyoung.top'
+  - '+.c31lyi3.cc'
   - '+.ca-sinfusi.com'
   - '+.caetar.com'
   - '+.calmate.cc'
@@ -478,6 +481,7 @@ payload:
   - '+.fzwqq.com'
   - '+.g74.com'
   - '+.g7c3wqc.cc'
+  - '+.g7w02h305n.com'
   - '+.gacicv.com'
   - '+.gaishitongshu.com'
   - '+.game.maj-soul.com'
@@ -820,6 +824,7 @@ payload:
   - '+.liyunol.com'
   - '+.ljj233.top'
   - '+.lmm85.com'
+  - '+.lodey15i1c6ia4k145h7.com'
   - '+.lodop.net'
   - '+.longmenshuju.com'
   - '+.loveutips.com'
@@ -950,6 +955,7 @@ payload:
   - '+.oemdss.com'
   - '+.ohdnhxj.com'
   - '+.oiapi.net'
+  - '+.oibpawormg.com'
   - '+.ok321.top'
   - '+.omq.cc'
   - '+.onebuygz.com'
@@ -970,6 +976,7 @@ payload:
   - '+.ottiptv.cc'
   - '+.ourom.top'
   - '+.ourschool.cc'
+  - '+.owpey1jjvm.com'
   - '+.p01.epsonconnect.com'
   - '+.packertec.com'
   - '+.paijitang.com'
@@ -1135,6 +1142,7 @@ payload:
   - '+.socbro.com'
   - '+.sofan.in'
   - '+.sollin.top'
+  - '+.songxichen.com'
   - '+.soofun.online'
   - '+.sososhu.com'
   - '+.soulteary.com'
@@ -1409,6 +1417,7 @@ payload:
   - '+.yeguo.app'
   - '+.yeguodj.com'
   - '+.ygdj17.com'
+  - '+.yh29228.com'
   - '+.yh29798.com'
   - '+.yhxjkj.top'
   - '+.yi-ll.com'
