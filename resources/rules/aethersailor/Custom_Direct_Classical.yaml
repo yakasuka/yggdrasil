@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 240a850b72d54f1e870c06e77a49dd32b4fa4f3a
-# total: 1831 (upstream 1831, extra 0)
+# upstream blob: 2df5beb9ba4a9cd6a87b053bdf6d739e5f33ad82
+# total: 1835 (upstream 1835, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -129,6 +129,7 @@ payload:
   - 'DOMAIN-SUFFIX,17van.com'
   - 'DOMAIN-SUFFIX,18927710.com'
   - 'DOMAIN-SUFFIX,1996999.xyz'
+  - 'DOMAIN-SUFFIX,1lg35zb.cc'
   - 'DOMAIN-SUFFIX,1o057bolbb.com'
   - 'DOMAIN-SUFFIX,1panel.dev'
   - 'DOMAIN-SUFFIX,204cloud.com'
@@ -468,6 +469,7 @@ payload:
   - 'DOMAIN-SUFFIX,dfhog.com'
   - 'DOMAIN-SUFFIX,dg3yy.com'
   - 'DOMAIN-SUFFIX,dggdjt.com'
+  - 'DOMAIN-SUFFIX,dgkux3v.cc'
   - 'DOMAIN-SUFFIX,dhjsnx.com'
   - 'DOMAIN-SUFFIX,dhub.kubesre.xyz'
   - 'DOMAIN-SUFFIX,diandaojia.net'
@@ -529,6 +531,7 @@ payload:
   - 'DOMAIN-SUFFIX,eyosc.com'
   - 'DOMAIN-SUFFIX,f691ax6.cc'
   - 'DOMAIN-SUFFIX,faka163.com'
+  - 'DOMAIN-SUFFIX,fanconn.com'
   - 'DOMAIN-SUFFIX,faramita.cloud'
   - 'DOMAIN-SUFFIX,fastify.cc'
   - 'DOMAIN-SUFFIX,fb71ef91e1014.beer'
@@ -759,6 +762,7 @@ payload:
   - 'DOMAIN-SUFFIX,hx0.store'
   - 'DOMAIN-SUFFIX,hxzhyl.com'
   - 'DOMAIN-SUFFIX,hybiome.com'
+  - 'DOMAIN-SUFFIX,hz-lawyer.com'
   - 'DOMAIN-SUFFIX,hzhuanen.top'
   - 'DOMAIN-SUFFIX,hzlawyer.net'
   - 'DOMAIN-SUFFIX,hzqsn.com'
