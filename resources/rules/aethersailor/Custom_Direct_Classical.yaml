@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: f99207696cff2a173d1d151886db9793840e4533
-# total: 1838 (upstream 1838, extra 0)
+# upstream blob: 40a8303f79c7f187b49a8419d7269f506965f7f4
+# total: 1845 (upstream 1845, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -125,6 +125,7 @@ payload:
   - 'DOMAIN-SUFFIX,14590562.com'
   - 'DOMAIN-SUFFIX,153532.com'
   - 'DOMAIN-SUFFIX,16688.store'
+  - 'DOMAIN-SUFFIX,16pa.top'
   - 'DOMAIN-SUFFIX,17227877.com'
   - 'DOMAIN-SUFFIX,17van.com'
   - 'DOMAIN-SUFFIX,18927710.com'
@@ -181,6 +182,7 @@ payload:
   - 'DOMAIN-SUFFIX,55555.ink'
   - 'DOMAIN-SUFFIX,56tvc.com'
   - 'DOMAIN-SUFFIX,580ai.net'
+  - 'DOMAIN-SUFFIX,5laoban.com'
   - 'DOMAIN-SUFFIX,60601826.com'
   - 'DOMAIN-SUFFIX,618208.xyz'
   - 'DOMAIN-SUFFIX,657192.com'
@@ -358,6 +360,7 @@ payload:
   - 'DOMAIN-SUFFIX,bxlsj.com'
   - 'DOMAIN-SUFFIX,byyang.top'
   - 'DOMAIN-SUFFIX,byyoung.top'
+  - 'DOMAIN-SUFFIX,c2r.top'
   - 'DOMAIN-SUFFIX,c31lyi3.cc'
   - 'DOMAIN-SUFFIX,ca-sinfusi.com'
   - 'DOMAIN-SUFFIX,caetar.com'
@@ -863,6 +866,7 @@ payload:
   - 'DOMAIN-SUFFIX,jzgj.com'
   - 'DOMAIN-SUFFIX,jztysg.com'
   - 'DOMAIN-SUFFIX,jzywy.com'
+  - 'DOMAIN-SUFFIX,kabaojiedan.com'
   - 'DOMAIN-SUFFIX,kaihong.com'
   - 'DOMAIN-SUFFIX,kaijiacloud.com'
   - 'DOMAIN-SUFFIX,kaijiejinrong.com'
@@ -910,6 +914,7 @@ payload:
   - 'DOMAIN-SUFFIX,ldboost.com'
   - 'DOMAIN-SUFFIX,ldd678.com'
   - 'DOMAIN-SUFFIX,leadweigh.com'
+  - 'DOMAIN-SUFFIX,leaflow.net'
   - 'DOMAIN-SUFFIX,leelen.com'
   - 'DOMAIN-SUFFIX,letaoedu.com'
   - 'DOMAIN-SUFFIX,letnovel3.com'
@@ -1346,6 +1351,7 @@ payload:
   - 'DOMAIN-SUFFIX,tlkg.com'
   - 'DOMAIN-SUFFIX,tluyou.com'
   - 'DOMAIN-SUFFIX,tmallyc.com'
+  - 'DOMAIN-SUFFIX,tmoretek.com'
   - 'DOMAIN-SUFFIX,tmwanba.com'
   - 'DOMAIN-SUFFIX,tnas.link'
   - 'DOMAIN-SUFFIX,tnas.online'
@@ -1572,6 +1578,7 @@ payload:
   - 'DOMAIN-SUFFIX,youkuimg.icu'
   - 'DOMAIN-SUFFIX,youqian.pro'
   - 'DOMAIN-SUFFIX,youzhiyouxing.com'
+  - 'DOMAIN-SUFFIX,yoyoadx.com'
   - 'DOMAIN-SUFFIX,yrqvlchq5.com'
   - 'DOMAIN-SUFFIX,ysdps.com'
   - 'DOMAIN-SUFFIX,yshoufa.com'
