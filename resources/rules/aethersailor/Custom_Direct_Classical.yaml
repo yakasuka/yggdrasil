@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 40a8303f79c7f187b49a8419d7269f506965f7f4
-# total: 1845 (upstream 1845, extra 0)
+# upstream blob: 8c03b90bf98105255df1054a8d608823a3b9dd76
+# total: 1846 (upstream 1846, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -907,6 +907,7 @@ payload:
   - 'DOMAIN-SUFFIX,kwai.net'
   - 'DOMAIN-SUFFIX,lanjiemao.com'
   - 'DOMAIN-SUFFIX,lanyun.net'
+  - 'DOMAIN-SUFFIX,lanzb.com'
   - 'DOMAIN-SUFFIX,laogongju.com'
   - 'DOMAIN-SUFFIX,latexlive.com'
   - 'DOMAIN-SUFFIX,laupqc.com'
