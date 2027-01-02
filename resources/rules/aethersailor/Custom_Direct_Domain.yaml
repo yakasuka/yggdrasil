@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Domain.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml
-# upstream blob: 9ff8e7eeeef2798e24a1ff1ea1f3b1325e4816c5
-# total: 1659 (upstream 1646, extra 13)
+# upstream blob: f722b66d5f28d938abb987ad40af09ce254ef2cb
+# total: 1663 (upstream 1650, extra 13)
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
@@ -37,6 +37,7 @@ payload:
   - '+.1o057bolbb.com'
   - '+.1panel.dev'
   - '+.204cloud.com'
+  - '+.207888.xyz'
   - '+.225284.xyz'
   - '+.23hh.la'
   - '+.25mao.com'
@@ -306,6 +307,7 @@ payload:
   - '+.chii.in'
   - '+.china-amass.com'
   - '+.chinatle.com'
+  - '+.chiptier.com'
   - '+.chixiatech.com'
   - '+.chocolateswap.com'
   - '+.chuangke.tv'
@@ -398,6 +400,7 @@ payload:
   - '+.dockerpull.pw'
   - '+.dothantech.com'
   - '+.douqq.com'
+  - '+.dpfydj.com'
   - '+.drefine.com'
   - '+.dropiy.com'
   - '+.drvceo.com'
@@ -623,6 +626,7 @@ payload:
   - '+.hiocloud.com'
   - '+.hiwms.com'
   - '+.hjgdrop.cc'
+  - '+.hjryxl.com'
   - '+.hkchat.app'
   - '+.hnchasing.com'
   - '+.hndk1.com'

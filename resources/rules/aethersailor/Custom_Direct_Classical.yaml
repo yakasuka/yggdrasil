@@ -1,7 +1,7 @@
 # GENERATED - DO NOT EDIT. Add your rules to overlays/Custom_Direct_Classical.yaml
 # upstream: Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical.yaml
-# upstream blob: 8ae360d25efaad42d5c5485c11f19932f613f68f
-# total: 1849 (upstream 1849, extra 0)
+# upstream blob: 20d5eb1427fcaa18688f5cdb3b798bbc8c9b03d3
+# total: 1853 (upstream 1853, extra 0)
 payload:
   - 'DOMAIN,controlplane.tailscale.com'
   - 'DOMAIN,derp10b.tailscale.com'
@@ -134,6 +134,7 @@ payload:
   - 'DOMAIN-SUFFIX,1o057bolbb.com'
   - 'DOMAIN-SUFFIX,1panel.dev'
   - 'DOMAIN-SUFFIX,204cloud.com'
+  - 'DOMAIN-SUFFIX,207888.xyz'
   - 'DOMAIN-SUFFIX,225284.xyz'
   - 'DOMAIN-SUFFIX,23hh.la'
   - 'DOMAIN-SUFFIX,25mao.com'
@@ -403,6 +404,7 @@ payload:
   - 'DOMAIN-SUFFIX,chii.in'
   - 'DOMAIN-SUFFIX,china-amass.com'
   - 'DOMAIN-SUFFIX,chinatle.com'
+  - 'DOMAIN-SUFFIX,chiptier.com'
   - 'DOMAIN-SUFFIX,chixiatech.com'
   - 'DOMAIN-SUFFIX,chocolateswap.com'
   - 'DOMAIN-SUFFIX,chuangke.tv'
@@ -495,6 +497,7 @@ payload:
   - 'DOMAIN-SUFFIX,dockerpull.pw'
   - 'DOMAIN-SUFFIX,dothantech.com'
   - 'DOMAIN-SUFFIX,douqq.com'
+  - 'DOMAIN-SUFFIX,dpfydj.com'
   - 'DOMAIN-SUFFIX,drefine.com'
   - 'DOMAIN-SUFFIX,dropiy.com'
   - 'DOMAIN-SUFFIX,drvceo.com'
@@ -720,6 +723,7 @@ payload:
   - 'DOMAIN-SUFFIX,hiocloud.com'
   - 'DOMAIN-SUFFIX,hiwms.com'
   - 'DOMAIN-SUFFIX,hjgdrop.cc'
+  - 'DOMAIN-SUFFIX,hjryxl.com'
   - 'DOMAIN-SUFFIX,hkchat.app'
   - 'DOMAIN-SUFFIX,hnchasing.com'
   - 'DOMAIN-SUFFIX,hndk1.com'
